@@ -1,0 +1,15 @@
+# robots.txt para Alonso G. & Asociados
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+
+# Sitemap
+Sitemap: https://criminal-defense-law.preview.emergentagent.com/sitemap.xml
+
+# Rastreadores específicos
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
